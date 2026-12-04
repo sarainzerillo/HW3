@@ -1,0 +1,298 @@
+id,element,STRIDE category,violated property,description,trust-boundary
+T001,ext-customer,Spoofing,Authentication,An attacker could impersonate the external entity ext-customer to interact with the network.,Yes
+T002,ext-customer,Repudiation,Non-repudiation,Actions performed by ext-customer may not be reliably recorded or attributable to that entity.,Yes
+T003,ext-employee,Spoofing,Authentication,An attacker could impersonate the external entity ext-employee to interact with the network.,Yes
+T004,ext-employee,Repudiation,Non-repudiation,Actions performed by ext-employee may not be reliably recorded or attributable to that entity.,Yes
+T005,ext-partner,Spoofing,Authentication,An attacker could impersonate the external entity ext-partner to interact with the network.,Yes
+T006,ext-partner,Repudiation,Non-repudiation,Actions performed by ext-partner may not be reliably recorded or attributable to that entity.,Yes
+T007,H01 - web-shop,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with web-shop (Public e-commerce front end).,Yes
+T008,H01 - web-shop,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by web-shop.",Yes
+T009,H01 - web-shop,Repudiation,Non-repudiation,Actions performed through web-shop may not be reliably logged or attributable to a user.,Yes
+T010,H01 - web-shop,Information Disclosure,Confidentiality,"Unauthorized access to web-shop could expose sensitive data, including: catalogue, orders-cache.",Yes
+T011,H01 - web-shop,Denial of Service,Availability,"An attacker could disrupt web-shop, preventing legitimate users or systems from accessing it.",Yes
+T012,H01 - web-shop,Elevation of Privilege,Authorization,An attacker could exploit web-shop to obtain privileges beyond those intended for its users.,Yes
+T013,H02 - dns,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with dns (Public DNS).,No
+T014,H02 - dns,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by dns.",No
+T015,H02 - dns,Repudiation,Non-repudiation,Actions performed through dns may not be reliably logged or attributable to a user.,No
+T016,H02 - dns,Information Disclosure,Confidentiality,"Unauthorized access to dns could expose sensitive data, including: zone-files.",No
+T017,H02 - dns,Denial of Service,Availability,"An attacker could disrupt dns, preventing legitimate users or systems from accessing it.",No
+T018,H02 - dns,Elevation of Privilege,Authorization,An attacker could exploit dns to obtain privileges beyond those intended for its users.,No
+T019,H03 - mail-gw,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with mail-gw (Mail gateway).,No
+T020,H03 - mail-gw,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by mail-gw.",No
+T021,H03 - mail-gw,Repudiation,Non-repudiation,Actions performed through mail-gw may not be reliably logged or attributable to a user.,No
+T022,H03 - mail-gw,Information Disclosure,Confidentiality,"Unauthorized access to mail-gw could expose sensitive data, including: mailboxes.",No
+T023,H03 - mail-gw,Denial of Service,Availability,"An attacker could disrupt mail-gw, preventing legitimate users or systems from accessing it.",No
+T024,H03 - mail-gw,Elevation of Privilege,Authorization,An attacker could exploit mail-gw to obtain privileges beyond those intended for its users.,No
+T025,H04 - vpn-gw,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with vpn-gw (Remote-access VPN).,Yes
+T026,H04 - vpn-gw,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by vpn-gw.",Yes
+T027,H04 - vpn-gw,Repudiation,Non-repudiation,Actions performed through vpn-gw may not be reliably logged or attributable to a user.,Yes
+T028,H04 - vpn-gw,Information Disclosure,Confidentiality,"Unauthorized access to vpn-gw could expose sensitive data, including: vpn-credentials.",Yes
+T029,H04 - vpn-gw,Denial of Service,Availability,"An attacker could disrupt vpn-gw, preventing legitimate users or systems from accessing it.",Yes
+T030,H04 - vpn-gw,Elevation of Privilege,Authorization,An attacker could exploit vpn-gw to obtain privileges beyond those intended for its users.,Yes
+T031,H05 - ftp-partners,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ftp-partners (Partner file exchange).,Yes
+T032,H05 - ftp-partners,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ftp-partners.",Yes
+T033,H05 - ftp-partners,Repudiation,Non-repudiation,Actions performed through ftp-partners may not be reliably logged or attributable to a user.,Yes
+T034,H05 - ftp-partners,Information Disclosure,Confidentiality,"Unauthorized access to ftp-partners could expose sensitive data, including: partner-files.",Yes
+T035,H05 - ftp-partners,Denial of Service,Availability,"An attacker could disrupt ftp-partners, preventing legitimate users or systems from accessing it.",Yes
+T036,H05 - ftp-partners,Elevation of Privilege,Authorization,An attacker could exploit ftp-partners to obtain privileges beyond those intended for its users.,Yes
+T037,H06 - reverse-proxy,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with reverse-proxy (Reverse proxy for intranet apps).,No
+T038,H06 - reverse-proxy,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by reverse-proxy.",No
+T039,H06 - reverse-proxy,Repudiation,Non-repudiation,Actions performed through reverse-proxy may not be reliably logged or attributable to a user.,No
+T040,H06 - reverse-proxy,Information Disclosure,Confidentiality,"Unauthorized access to reverse-proxy could expose sensitive data, including: the data handled by this host.",No
+T041,H06 - reverse-proxy,Denial of Service,Availability,"An attacker could disrupt reverse-proxy, preventing legitimate users or systems from accessing it.",No
+T042,H06 - reverse-proxy,Elevation of Privilege,Authorization,An attacker could exploit reverse-proxy to obtain privileges beyond those intended for its users.,No
+T043,H07 - ws-reception,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ws-reception (Corporate endpoint).,No
+T044,H07 - ws-reception,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ws-reception.",No
+T045,H07 - ws-reception,Repudiation,Non-repudiation,Actions performed through ws-reception may not be reliably logged or attributable to a user.,No
+T046,H07 - ws-reception,Information Disclosure,Confidentiality,"Unauthorized access to ws-reception could expose sensitive data, including: user-files.",No
+T047,H07 - ws-reception,Denial of Service,Availability,"An attacker could disrupt ws-reception, preventing legitimate users or systems from accessing it.",No
+T048,H07 - ws-reception,Elevation of Privilege,Authorization,An attacker could exploit ws-reception to obtain privileges beyond those intended for its users.,No
+T049,H08 - ws-finance,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ws-finance (Corporate endpoint).,No
+T050,H08 - ws-finance,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ws-finance.",No
+T051,H08 - ws-finance,Repudiation,Non-repudiation,Actions performed through ws-finance may not be reliably logged or attributable to a user.,No
+T052,H08 - ws-finance,Information Disclosure,Confidentiality,"Unauthorized access to ws-finance could expose sensitive data, including: user-files.",No
+T053,H08 - ws-finance,Denial of Service,Availability,"An attacker could disrupt ws-finance, preventing legitimate users or systems from accessing it.",No
+T054,H08 - ws-finance,Elevation of Privilege,Authorization,An attacker could exploit ws-finance to obtain privileges beyond those intended for its users.,No
+T055,H09 - ws-engineer,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ws-engineer (Corporate endpoint).,No
+T056,H09 - ws-engineer,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ws-engineer.",No
+T057,H09 - ws-engineer,Repudiation,Non-repudiation,Actions performed through ws-engineer may not be reliably logged or attributable to a user.,No
+T058,H09 - ws-engineer,Information Disclosure,Confidentiality,"Unauthorized access to ws-engineer could expose sensitive data, including: user-files.",No
+T059,H09 - ws-engineer,Denial of Service,Availability,"An attacker could disrupt ws-engineer, preventing legitimate users or systems from accessing it.",No
+T060,H09 - ws-engineer,Elevation of Privilege,Authorization,An attacker could exploit ws-engineer to obtain privileges beyond those intended for its users.,No
+T061,H10 - ws-hr,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ws-hr (Corporate endpoint).,No
+T062,H10 - ws-hr,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ws-hr.",No
+T063,H10 - ws-hr,Repudiation,Non-repudiation,Actions performed through ws-hr may not be reliably logged or attributable to a user.,No
+T064,H10 - ws-hr,Information Disclosure,Confidentiality,"Unauthorized access to ws-hr could expose sensitive data, including: user-files.",No
+T065,H10 - ws-hr,Denial of Service,Availability,"An attacker could disrupt ws-hr, preventing legitimate users or systems from accessing it.",No
+T066,H10 - ws-hr,Elevation of Privilege,Authorization,An attacker could exploit ws-hr to obtain privileges beyond those intended for its users.,No
+T067,H11 - ws-admin,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ws-admin (Corporate endpoint).,No
+T068,H11 - ws-admin,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ws-admin.",No
+T069,H11 - ws-admin,Repudiation,Non-repudiation,Actions performed through ws-admin may not be reliably logged or attributable to a user.,No
+T070,H11 - ws-admin,Information Disclosure,Confidentiality,"Unauthorized access to ws-admin could expose sensitive data, including: user-files, domain-admin-credentials-cached.",No
+T071,H11 - ws-admin,Denial of Service,Availability,"An attacker could disrupt ws-admin, preventing legitimate users or systems from accessing it.",No
+T072,H11 - ws-admin,Elevation of Privilege,Authorization,An attacker could exploit ws-admin to obtain privileges beyond those intended for its users.,No
+T073,H12 - printer-floor2,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with printer-floor2 (Corporate endpoint).,No
+T074,H12 - printer-floor2,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by printer-floor2.",No
+T075,H12 - printer-floor2,Repudiation,Non-repudiation,Actions performed through printer-floor2 may not be reliably logged or attributable to a user.,No
+T076,H12 - printer-floor2,Information Disclosure,Confidentiality,"Unauthorized access to printer-floor2 could expose sensitive data, including: user-files.",No
+T077,H12 - printer-floor2,Denial of Service,Availability,"An attacker could disrupt printer-floor2, preventing legitimate users or systems from accessing it.",No
+T078,H12 - printer-floor2,Elevation of Privilege,Authorization,An attacker could exploit printer-floor2 to obtain privileges beyond those intended for its users.,No
+T079,H13 - dc01,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with dc01 (Domain controller).,No
+T080,H13 - dc01,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by dc01.",No
+T081,H13 - dc01,Repudiation,Non-repudiation,Actions performed through dc01 may not be reliably logged or attributable to a user.,No
+T082,H13 - dc01,Information Disclosure,Confidentiality,"Unauthorized access to dc01 could expose sensitive data, including: ad-database, password-hashes.",No
+T083,H13 - dc01,Denial of Service,Availability,"An attacker could disrupt dc01, preventing legitimate users or systems from accessing it.",No
+T084,H13 - dc01,Elevation of Privilege,Authorization,An attacker could exploit dc01 to obtain privileges beyond those intended for its users.,No
+T085,H14 - fileserver,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with fileserver (File server).,No
+T086,H14 - fileserver,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by fileserver.",No
+T087,H14 - fileserver,Repudiation,Non-repudiation,Actions performed through fileserver may not be reliably logged or attributable to a user.,No
+T088,H14 - fileserver,Information Disclosure,Confidentiality,"Unauthorized access to fileserver could expose sensitive data, including: shared-documents.",No
+T089,H14 - fileserver,Denial of Service,Availability,"An attacker could disrupt fileserver, preventing legitimate users or systems from accessing it.",No
+T090,H14 - fileserver,Elevation of Privilege,Authorization,An attacker could exploit fileserver to obtain privileges beyond those intended for its users.,No
+T091,H15 - wiki,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with wiki (Intranet wiki).,No
+T092,H15 - wiki,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by wiki.",No
+T093,H15 - wiki,Repudiation,Non-repudiation,Actions performed through wiki may not be reliably logged or attributable to a user.,No
+T094,H15 - wiki,Information Disclosure,Confidentiality,"Unauthorized access to wiki could expose sensitive data, including: internal-docs.",No
+T095,H15 - wiki,Denial of Service,Availability,"An attacker could disrupt wiki, preventing legitimate users or systems from accessing it.",No
+T096,H15 - wiki,Elevation of Privilege,Authorization,An attacker could exploit wiki to obtain privileges beyond those intended for its users.,No
+T097,H16 - gitlab,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with gitlab (Source code and CI).,No
+T098,H16 - gitlab,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by gitlab.",No
+T099,H16 - gitlab,Repudiation,Non-repudiation,Actions performed through gitlab may not be reliably logged or attributable to a user.,No
+T100,H16 - gitlab,Information Disclosure,Confidentiality,"Unauthorized access to gitlab could expose sensitive data, including: source-code, deploy-keys.",No
+T101,H16 - gitlab,Denial of Service,Availability,"An attacker could disrupt gitlab, preventing legitimate users or systems from accessing it.",No
+T102,H16 - gitlab,Elevation of Privilege,Authorization,An attacker could exploit gitlab to obtain privileges beyond those intended for its users.,No
+T103,H17 - app-server,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with app-server (Business application backend).,Yes
+T104,H17 - app-server,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by app-server.",Yes
+T105,H17 - app-server,Repudiation,Non-repudiation,Actions performed through app-server may not be reliably logged or attributable to a user.,Yes
+T106,H17 - app-server,Information Disclosure,Confidentiality,"Unauthorized access to app-server could expose sensitive data, including: session-data, db-credentials.",Yes
+T107,H17 - app-server,Denial of Service,Availability,"An attacker could disrupt app-server, preventing legitimate users or systems from accessing it.",Yes
+T108,H17 - app-server,Elevation of Privilege,Authorization,An attacker could exploit app-server to obtain privileges beyond those intended for its users.,Yes
+T109,H18 - backup,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with backup (Backup server).,Yes
+T110,H18 - backup,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by backup.",Yes
+T111,H18 - backup,Repudiation,Non-repudiation,Actions performed through backup may not be reliably logged or attributable to a user.,Yes
+T112,H18 - backup,Information Disclosure,Confidentiality,"Unauthorized access to backup could expose sensitive data, including: db-backups.",Yes
+T113,H18 - backup,Denial of Service,Availability,"An attacker could disrupt backup, preventing legitimate users or systems from accessing it.",Yes
+T114,H18 - backup,Elevation of Privilege,Authorization,An attacker could exploit backup to obtain privileges beyond those intended for its users.,Yes
+T115,H19 - log-server,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with log-server (Central logging).,Yes
+T116,H19 - log-server,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by log-server.",Yes
+T117,H19 - log-server,Repudiation,Non-repudiation,Actions performed through log-server may not be reliably logged or attributable to a user.,Yes
+T118,H19 - log-server,Information Disclosure,Confidentiality,"Unauthorized access to log-server could expose sensitive data, including: audit-logs.",Yes
+T119,H19 - log-server,Denial of Service,Availability,"An attacker could disrupt log-server, preventing legitimate users or systems from accessing it.",Yes
+T120,H19 - log-server,Elevation of Privilege,Authorization,An attacker could exploit log-server to obtain privileges beyond those intended for its users.,Yes
+T121,H20 - db-customers,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with db-customers (Customer database).,Yes
+T122,H20 - db-customers,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by db-customers.",Yes
+T123,H20 - db-customers,Repudiation,Non-repudiation,Actions performed through db-customers may not be reliably logged or attributable to a user.,Yes
+T124,H20 - db-customers,Information Disclosure,Confidentiality,"Unauthorized access to db-customers could expose sensitive data, including: customer-pii, payment-tokens.",Yes
+T125,H20 - db-customers,Denial of Service,Availability,"An attacker could disrupt db-customers, preventing legitimate users or systems from accessing it.",Yes
+T126,H20 - db-customers,Elevation of Privilege,Authorization,An attacker could exploit db-customers to obtain privileges beyond those intended for its users.,Yes
+T127,H21 - db-finance,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with db-finance (Finance database).,Yes
+T128,H21 - db-finance,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by db-finance.",Yes
+T129,H21 - db-finance,Repudiation,Non-repudiation,Actions performed through db-finance may not be reliably logged or attributable to a user.,Yes
+T130,H21 - db-finance,Information Disclosure,Confidentiality,"Unauthorized access to db-finance could expose sensitive data, including: ledger, payroll.",Yes
+T131,H21 - db-finance,Denial of Service,Availability,"An attacker could disrupt db-finance, preventing legitimate users or systems from accessing it.",Yes
+T132,H21 - db-finance,Elevation of Privilege,Authorization,An attacker could exploit db-finance to obtain privileges beyond those intended for its users.,Yes
+T133,H22 - db-hr,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with db-hr (HR database (fully patched)).,Yes
+T134,H22 - db-hr,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by db-hr.",Yes
+T135,H22 - db-hr,Repudiation,Non-repudiation,Actions performed through db-hr may not be reliably logged or attributable to a user.,Yes
+T136,H22 - db-hr,Information Disclosure,Confidentiality,"Unauthorized access to db-hr could expose sensitive data, including: hr-records.",Yes
+T137,H22 - db-hr,Denial of Service,Availability,"An attacker could disrupt db-hr, preventing legitimate users or systems from accessing it.",Yes
+T138,H22 - db-hr,Elevation of Privilege,Authorization,An attacker could exploit db-hr to obtain privileges beyond those intended for its users.,Yes
+T139,H23 - dev-ws1,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with dev-ws1 (Developer workstation).,No
+T140,H23 - dev-ws1,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by dev-ws1.",No
+T141,H23 - dev-ws1,Repudiation,Non-repudiation,Actions performed through dev-ws1 may not be reliably logged or attributable to a user.,No
+T142,H23 - dev-ws1,Information Disclosure,Confidentiality,"Unauthorized access to dev-ws1 could expose sensitive data, including: source-checkouts.",No
+T143,H23 - dev-ws1,Denial of Service,Availability,"An attacker could disrupt dev-ws1, preventing legitimate users or systems from accessing it.",No
+T144,H23 - dev-ws1,Elevation of Privilege,Authorization,An attacker could exploit dev-ws1 to obtain privileges beyond those intended for its users.,No
+T145,H24 - test-cms,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with test-cms (Test CMS).,No
+T146,H24 - test-cms,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by test-cms.",No
+T147,H24 - test-cms,Repudiation,Non-repudiation,Actions performed through test-cms may not be reliably logged or attributable to a user.,No
+T148,H24 - test-cms,Information Disclosure,Confidentiality,"Unauthorized access to test-cms could expose sensitive data, including: test-data.",No
+T149,H24 - test-cms,Denial of Service,Availability,"An attacker could disrupt test-cms, preventing legitimate users or systems from accessing it.",No
+T150,H24 - test-cms,Elevation of Privilege,Authorization,An attacker could exploit test-cms to obtain privileges beyond those intended for its users.,No
+T151,H25 - ci-runner,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with ci-runner (CI runner).,No
+T152,H25 - ci-runner,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by ci-runner.",No
+T153,H25 - ci-runner,Repudiation,Non-repudiation,Actions performed through ci-runner may not be reliably logged or attributable to a user.,No
+T154,H25 - ci-runner,Information Disclosure,Confidentiality,"Unauthorized access to ci-runner could expose sensitive data, including: deploy-keys.",No
+T155,H25 - ci-runner,Denial of Service,Availability,"An attacker could disrupt ci-runner, preventing legitimate users or systems from accessing it.",No
+T156,H25 - ci-runner,Elevation of Privilege,Authorization,An attacker could exploit ci-runner to obtain privileges beyond those intended for its users.,No
+T157,H26 - jump-host,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with jump-host (Administrative jump host).,No
+T158,H26 - jump-host,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by jump-host.",No
+T159,H26 - jump-host,Repudiation,Non-repudiation,Actions performed through jump-host may not be reliably logged or attributable to a user.,No
+T160,H26 - jump-host,Information Disclosure,Confidentiality,"Unauthorized access to jump-host could expose sensitive data, including: ssh-keys.",No
+T161,H26 - jump-host,Denial of Service,Availability,"An attacker could disrupt jump-host, preventing legitimate users or systems from accessing it.",No
+T162,H26 - jump-host,Elevation of Privilege,Authorization,An attacker could exploit jump-host to obtain privileges beyond those intended for its users.,No
+T163,H27 - monitoring,Spoofing,Authentication,An attacker could impersonate a legitimate user or system interacting with monitoring (Monitoring).,Yes
+T164,H27 - monitoring,Tampering,Integrity,"An attacker could modify the configuration, inputs, or data processed by monitoring.",Yes
+T165,H27 - monitoring,Repudiation,Non-repudiation,Actions performed through monitoring may not be reliably logged or attributable to a user.,Yes
+T166,H27 - monitoring,Information Disclosure,Confidentiality,"Unauthorized access to monitoring could expose sensitive data, including: dashboards.",Yes
+T167,H27 - monitoring,Denial of Service,Availability,"An attacker could disrupt monitoring, preventing legitimate users or systems from accessing it.",Yes
+T168,H27 - monitoring,Elevation of Privilege,Authorization,An attacker could exploit monitoring to obtain privileges beyond those intended for its users.,Yes
+T169,H01::catalogue,Tampering,Integrity,An attacker could modify the stored asset catalogue without authorization.,Yes
+T170,H01::catalogue,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset catalogue.,Yes
+T171,H01::catalogue,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset catalogue unavailable.",Yes
+T172,H01::orders-cache,Tampering,Integrity,An attacker could modify the stored asset orders-cache without authorization.,Yes
+T173,H01::orders-cache,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset orders-cache.,Yes
+T174,H01::orders-cache,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset orders-cache unavailable.",Yes
+T175,H02::zone-files,Tampering,Integrity,An attacker could modify the stored asset zone-files without authorization.,No
+T176,H02::zone-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset zone-files.,No
+T177,H02::zone-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset zone-files unavailable.",No
+T178,H03::mailboxes,Tampering,Integrity,An attacker could modify the stored asset mailboxes without authorization.,No
+T179,H03::mailboxes,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset mailboxes.,No
+T180,H03::mailboxes,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset mailboxes unavailable.",No
+T181,H04::vpn-credentials,Tampering,Integrity,An attacker could modify the stored asset vpn-credentials without authorization.,Yes
+T182,H04::vpn-credentials,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset vpn-credentials.,Yes
+T183,H04::vpn-credentials,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset vpn-credentials unavailable.",Yes
+T184,H05::partner-files,Tampering,Integrity,An attacker could modify the stored asset partner-files without authorization.,Yes
+T185,H05::partner-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset partner-files.,Yes
+T186,H05::partner-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset partner-files unavailable.",Yes
+T187,H07::user-files,Tampering,Integrity,An attacker could modify the stored asset user-files without authorization.,No
+T188,H07::user-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset user-files.,No
+T189,H07::user-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset user-files unavailable.",No
+T190,H08::user-files,Tampering,Integrity,An attacker could modify the stored asset user-files without authorization.,No
+T191,H08::user-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset user-files.,No
+T192,H08::user-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset user-files unavailable.",No
+T193,H09::user-files,Tampering,Integrity,An attacker could modify the stored asset user-files without authorization.,No
+T194,H09::user-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset user-files.,No
+T195,H09::user-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset user-files unavailable.",No
+T196,H10::user-files,Tampering,Integrity,An attacker could modify the stored asset user-files without authorization.,No
+T197,H10::user-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset user-files.,No
+T198,H10::user-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset user-files unavailable.",No
+T199,H11::user-files,Tampering,Integrity,An attacker could modify the stored asset user-files without authorization.,No
+T200,H11::user-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset user-files.,No
+T201,H11::user-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset user-files unavailable.",No
+T202,H11::domain-admin-credentials-cached,Tampering,Integrity,An attacker could modify the stored asset domain-admin-credentials-cached without authorization.,No
+T203,H11::domain-admin-credentials-cached,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset domain-admin-credentials-cached.,No
+T204,H11::domain-admin-credentials-cached,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset domain-admin-credentials-cached unavailable.",No
+T205,H12::user-files,Tampering,Integrity,An attacker could modify the stored asset user-files without authorization.,No
+T206,H12::user-files,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset user-files.,No
+T207,H12::user-files,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset user-files unavailable.",No
+T208,H13::ad-database,Tampering,Integrity,An attacker could modify the stored asset ad-database without authorization.,No
+T209,H13::ad-database,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset ad-database.,No
+T210,H13::ad-database,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset ad-database unavailable.",No
+T211,H13::password-hashes,Tampering,Integrity,An attacker could modify the stored asset password-hashes without authorization.,No
+T212,H13::password-hashes,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset password-hashes.,No
+T213,H13::password-hashes,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset password-hashes unavailable.",No
+T214,H14::shared-documents,Tampering,Integrity,An attacker could modify the stored asset shared-documents without authorization.,No
+T215,H14::shared-documents,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset shared-documents.,No
+T216,H14::shared-documents,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset shared-documents unavailable.",No
+T217,H15::internal-docs,Tampering,Integrity,An attacker could modify the stored asset internal-docs without authorization.,No
+T218,H15::internal-docs,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset internal-docs.,No
+T219,H15::internal-docs,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset internal-docs unavailable.",No
+T220,H16::source-code,Tampering,Integrity,An attacker could modify the stored asset source-code without authorization.,No
+T221,H16::source-code,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset source-code.,No
+T222,H16::source-code,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset source-code unavailable.",No
+T223,H16::deploy-keys,Tampering,Integrity,An attacker could modify the stored asset deploy-keys without authorization.,No
+T224,H16::deploy-keys,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset deploy-keys.,No
+T225,H16::deploy-keys,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset deploy-keys unavailable.",No
+T226,H17::session-data,Tampering,Integrity,An attacker could modify the stored asset session-data without authorization.,Yes
+T227,H17::session-data,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset session-data.,Yes
+T228,H17::session-data,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset session-data unavailable.",Yes
+T229,H17::db-credentials,Tampering,Integrity,An attacker could modify the stored asset db-credentials without authorization.,Yes
+T230,H17::db-credentials,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset db-credentials.,Yes
+T231,H17::db-credentials,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset db-credentials unavailable.",Yes
+T232,H18::db-backups,Tampering,Integrity,An attacker could modify the stored asset db-backups without authorization.,Yes
+T233,H18::db-backups,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset db-backups.,Yes
+T234,H18::db-backups,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset db-backups unavailable.",Yes
+T235,H19::audit-logs,Tampering,Integrity,An attacker could modify the stored asset audit-logs without authorization.,Yes
+T236,H19::audit-logs,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset audit-logs.,Yes
+T237,H19::audit-logs,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset audit-logs unavailable.",Yes
+T238,H20::customer-pii,Tampering,Integrity,An attacker could modify the stored asset customer-pii without authorization.,Yes
+T239,H20::customer-pii,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset customer-pii.,Yes
+T240,H20::customer-pii,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset customer-pii unavailable.",Yes
+T241,H20::payment-tokens,Tampering,Integrity,An attacker could modify the stored asset payment-tokens without authorization.,Yes
+T242,H20::payment-tokens,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset payment-tokens.,Yes
+T243,H20::payment-tokens,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset payment-tokens unavailable.",Yes
+T244,H21::ledger,Tampering,Integrity,An attacker could modify the stored asset ledger without authorization.,Yes
+T245,H21::ledger,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset ledger.,Yes
+T246,H21::ledger,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset ledger unavailable.",Yes
+T247,H21::payroll,Tampering,Integrity,An attacker could modify the stored asset payroll without authorization.,Yes
+T248,H21::payroll,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset payroll.,Yes
+T249,H21::payroll,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset payroll unavailable.",Yes
+T250,H22::hr-records,Tampering,Integrity,An attacker could modify the stored asset hr-records without authorization.,Yes
+T251,H22::hr-records,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset hr-records.,Yes
+T252,H22::hr-records,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset hr-records unavailable.",Yes
+T253,H23::source-checkouts,Tampering,Integrity,An attacker could modify the stored asset source-checkouts without authorization.,No
+T254,H23::source-checkouts,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset source-checkouts.,No
+T255,H23::source-checkouts,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset source-checkouts unavailable.",No
+T256,H24::test-data,Tampering,Integrity,An attacker could modify the stored asset test-data without authorization.,No
+T257,H24::test-data,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset test-data.,No
+T258,H24::test-data,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset test-data unavailable.",No
+T259,H25::deploy-keys,Tampering,Integrity,An attacker could modify the stored asset deploy-keys without authorization.,No
+T260,H25::deploy-keys,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset deploy-keys.,No
+T261,H25::deploy-keys,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset deploy-keys unavailable.",No
+T262,H26::ssh-keys,Tampering,Integrity,An attacker could modify the stored asset ssh-keys without authorization.,No
+T263,H26::ssh-keys,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset ssh-keys.,No
+T264,H26::ssh-keys,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset ssh-keys unavailable.",No
+T265,H27::dashboards,Tampering,Integrity,An attacker could modify the stored asset dashboards without authorization.,Yes
+T266,H27::dashboards,Information Disclosure,Confidentiality,Unauthorized access could expose the stored asset dashboards.,Yes
+T267,H27::dashboards,Denial of Service,Availability,"An attacker could delete, corrupt, or make the stored asset dashboards unavailable.",Yes
+T268,F1: ext-customer -> H01,Tampering,Integrity,An attacker could intercept and modify orders transmitted through HTTPS.,Yes
+T269,F1: ext-customer -> H01,Information Disclosure,Confidentiality,An attacker could intercept and disclose orders transmitted through HTTPS.,Yes
+T270,F1: ext-customer -> H01,Denial of Service,Availability,An attacker could disrupt the transmission of orders through HTTPS.,Yes
+T271,F2: H01 -> H17,Tampering,Integrity,An attacker could intercept and modify order-requests transmitted through HTTP.,Yes
+T272,F2: H01 -> H17,Information Disclosure,Confidentiality,An attacker could intercept and disclose order-requests transmitted through HTTP.,Yes
+T273,F2: H01 -> H17,Denial of Service,Availability,An attacker could disrupt the transmission of order-requests through HTTP.,Yes
+T274,F3: H17 -> H20,Tampering,Integrity,An attacker could intercept and modify customer-records transmitted through MySQL.,Yes
+T275,F3: H17 -> H20,Information Disclosure,Confidentiality,An attacker could intercept and disclose customer-records transmitted through MySQL.,Yes
+T276,F3: H17 -> H20,Denial of Service,Availability,An attacker could disrupt the transmission of customer-records through MySQL.,Yes
+T277,F4: H17 -> H21,Tampering,Integrity,An attacker could intercept and modify invoices transmitted through PostgreSQL.,Yes
+T278,F4: H17 -> H21,Information Disclosure,Confidentiality,An attacker could intercept and disclose invoices transmitted through PostgreSQL.,Yes
+T279,F4: H17 -> H21,Denial of Service,Availability,An attacker could disrupt the transmission of invoices through PostgreSQL.,Yes
+T280,F5: H18 -> H20,Tampering,Integrity,An attacker could intercept and modify db-backup transmitted through SSH.,Yes
+T281,F5: H18 -> H20,Information Disclosure,Confidentiality,An attacker could intercept and disclose db-backup transmitted through SSH.,Yes
+T282,F5: H18 -> H20,Denial of Service,Availability,An attacker could disrupt the transmission of db-backup through SSH.,Yes
+T283,F6: H18 -> H21,Tampering,Integrity,An attacker could intercept and modify db-backup transmitted through SSH.,Yes
+T284,F6: H18 -> H21,Information Disclosure,Confidentiality,An attacker could intercept and disclose db-backup transmitted through SSH.,Yes
+T285,F6: H18 -> H21,Denial of Service,Availability,An attacker could disrupt the transmission of db-backup through SSH.,Yes
+T286,F7: H18 -> H22,Tampering,Integrity,An attacker could intercept and modify db-backup transmitted through SSH.,Yes
+T287,F7: H18 -> H22,Information Disclosure,Confidentiality,An attacker could intercept and disclose db-backup transmitted through SSH.,Yes
+T288,F7: H18 -> H22,Denial of Service,Availability,An attacker could disrupt the transmission of db-backup through SSH.,Yes
+T289,F8: ext-partner -> H05,Tampering,Integrity,An attacker could intercept and modify partner-files transmitted through FTP.,Yes
+T290,F8: ext-partner -> H05,Information Disclosure,Confidentiality,An attacker could intercept and disclose partner-files transmitted through FTP.,Yes
+T291,F8: ext-partner -> H05,Denial of Service,Availability,An attacker could disrupt the transmission of partner-files through FTP.,Yes
+T292,F9: ext-employee -> H04,Tampering,Integrity,An attacker could intercept and modify vpn-session transmitted through HTTPS.,Yes
+T293,F9: ext-employee -> H04,Information Disclosure,Confidentiality,An attacker could intercept and disclose vpn-session transmitted through HTTPS.,Yes
+T294,F9: ext-employee -> H04,Denial of Service,Availability,An attacker could disrupt the transmission of vpn-session through HTTPS.,Yes
+T295,F10: H19 -> H27,Tampering,Integrity,An attacker could intercept and modify metrics transmitted through HTTP.,Yes
+T296,F10: H19 -> H27,Information Disclosure,Confidentiality,An attacker could intercept and disclose metrics transmitted through HTTP.,Yes
+T297,F10: H19 -> H27,Denial of Service,Availability,An attacker could disrupt the transmission of metrics through HTTP.,Yes
