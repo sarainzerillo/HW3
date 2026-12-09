@@ -1,0 +1,19 @@
+id,name,type,cost,residual_risk,risk_reduction,efficiency,surviving_paths,remaining_edges
+M03,Patch Pulse Secure on H04,patch,6000,3.074611941180988,0.3657857467414787,6.096429112357978e-05,26,166
+M13,Restrict VPN pool: block H04 to corp-lan except required ports,block_flow,7000,3.074611941180988,0.3657857467414787,5.22551066773541e-05,26,177
+M05,Patch Windows 7 workstations (upgrade to Windows 10),patch,25000,2.1378908305374598,1.3025068573850067,5.210027429540027e-05,2,171
+M14,Deploy EDR on all servers (halves exploit success: x2 mean time to attack),scale_time,45000,1.6647407523224067,1.7756569356000598,3.9459043013334664e-05,30,179
+M01,Patch Apache httpd on H01,patch,4000,3.4403976879224665,0.0,0.0,22,166
+M02,Patch Exchange on H03,patch,9000,3.4403976879224665,0.0,0.0,30,166
+M04,"Retire vsftpd, move to SFTP on H05",patch,3000,3.4403976879224665,0.0,0.0,30,178
+M06,Patch Struts on H17,patch,5000,3.4403976879224665,0.0,0.0,18,165
+M07,Patch Zerologon and enforce secure channel on H13,patch,3000,3.4403976879224665,0.0,0.0,30,179
+M08,"Patch Linux local privilege escalations (polkit, sudo) fleet-wide",patch,8000,3.4403976879224665,0.0,0.0,30,179
+M09,Upgrade MySQL and kernel on H20,patch,15000,3.4403976879224665,0.0,0.0,30,171
+M10,"Block direct DMZ to DB flow (H01 to H20), route via application tier",block_flow,12000,3.4403976879224665,0.0,0.0,30,177
+M11,Segment corp-lan from server-lan (allow only AD and file services),block_flow,30000,3.4403976879224665,0.0,0.0,18,143
+M12,"Remove cached domain-admin credentials from H11 (tiered admin model, LAPS)",remove_trust,10000,3.4403976879224665,0.0,0.0,30,176
+M15,Patch Grafana and Confluence,patch,4000,3.4403976879224665,0.0,0.0,6,151
+M16,Rotate default printer password,fix_misconfig,200,3.4403976879224665,0.0,0.0,30,179
+M17,Disable SSH password login and enable lockout on H26,fix_misconfig,500,3.4403976879224665,0.0,0.0,15,167
+M18,"Full network IDS (detection only, no effect on path feasibility)",detect_only,60000,3.4403976879224665,0.0,0.0,30,179
